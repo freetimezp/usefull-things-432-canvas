@@ -9,3 +9,12 @@
 a {
     text-decoration: none;
 }
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1200px;
+    background: radial-gradient(circle at 20% 20%, #ff6b6b33, transparent 40%),
+        radial-gradient(circle at 80% 80%, #ff878733, transparent 40%), #0e0e11;
+}
