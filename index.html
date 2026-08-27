@@ -1,15 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
         <link rel="stylesheet" href="./assets/css/style.css" />
-        <title>Project</title>
+
+        <title>Project — Digital Matter</title>
     </head>
 
     <body>
+        <div class="page">
+            <header class="header">
+                <a href="#" class="logo">FORM<span>.</span></a>
+
+                <div class="header-meta">
+                    <span>CREATIVE STUDIO</span>
+                    <span>© 2026</span>
+                </div>
+
+                <button class="menu-btn">
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+
+            <main class="hero">
+                <div class="hero-glow"></div>
+
+                <div class="hero-content">
+                    <div class="hero-eyebrow">
+                        <span>#432</span>
+                        <span>DIGITAL MATTER</span>
+                    </div>
+
+                    <h1>
+                        <span>Shape</span>
+                        <span><em>geometry.</em></span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Experimental digital experiences built from motion,
+                        light and raw geometry.
+                    </p>
+
+                    <a href="#" class="hero-link">
+                        <span>Explore the work</span>
+                        <span class="arrow">↗</span>
+                    </a>
+                </div>
+
+                <div class="hero-footer">
+                    <div class="footer-item">
+                        <span>SCROLL</span>
+                        <div class="scroll-line"></div>
+                    </div>
+
+                    <div class="footer-item footer-location">
+                        <span>47° 29' N</span>
+                        <span>19° 02' E</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+
         <canvas id="bg"></canvas>
+
+        <div class="grain"></div>
+
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 
         <script type="module" src="./assets/js/main.js"></script>
     </body>
