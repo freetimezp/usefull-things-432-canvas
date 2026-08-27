@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    user-select: none;
 }
 
 html,
@@ -384,6 +385,10 @@ h1 em {
         padding: 0 22px;
         align-items: flex-end;
         padding-bottom: 17vh;
+    }
+
+    .hero-content {
+        top: -200px;
     }
 
     .hero-glow {

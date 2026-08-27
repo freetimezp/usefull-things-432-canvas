@@ -170,7 +170,8 @@ gsap.set(".hero-link", {
 
 gsap.set(".header", {
     opacity: 0,
-    y: -20,
+    y: -50,
+    scale: 2,
 });
 
 gsap.set(".hero-footer", {
@@ -206,6 +207,7 @@ intro
     .to(".header", {
         opacity: 1,
         y: 0,
+        scale: 1,
         duration: 1,
     })
 
